@@ -84,3 +84,10 @@ eng.po2020@gmail.com
 [طلب حذف الحساب والبيانات](https://engpo2020-ops.github.io/amperi-iq-privacy/delete-account.html)
 
 البريد الإلكتروني للدعم: eng.po2020@gmail.com
+## حذف الحساب والبيانات
+
+يمكن لمستخدمي تطبيق أمبيري IQ طلب حذف حساباتهم والبيانات المرتبطة بها من داخل التطبيق أو من خلال الرابط التالي، حتى بعد حذف التطبيق أو انتهاء الاشتراك.
+
+[طلب حذف الحساب والبيانات](https://engpo2020-ops.github.io/amperi-iq-privacy/delete-account.html)
+
+البريد الإلكتروني للدعم: eng.po2020@gmail.com
